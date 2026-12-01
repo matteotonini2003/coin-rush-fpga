@@ -48,4 +48,10 @@ University of Pisa — Electronic Engineering
 
 ## Copyright and reuse
 
-This repository is publicly accessible for viewing and educational reference. **No reuse license is granted by the mere publication of these files.** 
+The original documentation and demonstration screenshots in this repository are made available under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license, subject to the rights of the authors and any applicable third-party rights.
+
+You are free to share and adapt the licensed material, provided that appropriate credit is given to the original authors, a link to the license is included, and any modifications are indicated.
+
+See the [LICENSE](LICENSE) file for further information.
+
+The complete Verilog RTL source code is not publicly available and is not included in this license. Any third-party materials remain subject to their respective licenses and copyright restrictions.
