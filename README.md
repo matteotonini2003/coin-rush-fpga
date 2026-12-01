@@ -48,4 +48,4 @@ University of Pisa — Electronic Engineering
 
 ## Copyright and reuse
 
-This repository is publicly accessible for viewing and educational reference. **No reuse license is granted by the mere publication of these files.** The authors may add an explicit license for the written documentation after agreeing on the terms and checking the rights to any included third-party material.
+This repository is publicly accessible for viewing and educational reference. **No reuse license is granted by the mere publication of these files.** 
