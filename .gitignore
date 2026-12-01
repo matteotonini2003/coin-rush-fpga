@@ -1,0 +1,93 @@
+# Coin Rush — documentation-only public repository
+# Keep README.md, docs/*.pdf and screenshots/*.png under version control.
+
+# OS / file-manager metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# LaTeX auxiliary/generated files (NOT the final reports)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+_minted-*/
+
+# Python tooling and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# FPGA/RTL sources and implementation files intentionally NOT published
+*.v
+*.sv
+*.vh
+*.svh
+*.vhd
+*.vhdl
+*.qpf
+*.qsf
+*.qip
+*.qsys
+*.sdc
+*.sof
+*.pof
+*.mif
+*.hex
+*.mem
+*.rpt
+*.smsg
+*.qws
+
+# Build and simulator outputs
+build/
+obj_dir/
+output_files/
+incremental_db/
+db/
+simulation/
+*.vcd
+*.fst
+*.wlf
+*.vvp
+*.exe
+*.o
+
+# Local packages (upload their contents, not archives)
+*.zip
+*.7z
+*.rar
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# PDFs and PNG screenshots are intentionally NOT ignored.

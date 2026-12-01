@@ -1,0 +1,34 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Coin Rush — Technical Documentation Repository
+Copyright (c) 2026 Coin Rush contributors
+
+The original written documentation, README text, and original project-created
+screenshots in this repository are made available under the Creative Commons
+Attribution 4.0 International license, to the extent that their respective
+copyright holders have authorized this licensing.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You are free to share and adapt the licensed material, including for commercial
+purposes, provided that you give appropriate credit, link to the license, and
+indicate whether changes were made, as required by the license.
+
+Suggested attribution:
+  Coin Rush contributors, "Coin Rush — FPGA Arcade Game",
+  https://github.com/matteotonini2003/coin-rush-fpga,
+  licensed under CC BY 4.0.
+
+Scope and third-party material:
+- This license covers only material for which the relevant authors/rightsholders
+  have the authority to grant rights under CC BY 4.0.
+- Third-party materials, trademarks, logos, and other materials identified as
+  separately licensed are NOT relicensed by this notice.
+- Unpublished RTL/HDL sources and other unpublished project materials are NOT
+  covered by this license. No rights to those materials are granted here.
+- Contributors must agree to license any jointly authored or independently
+  owned materials before those materials are published under this notice.
+
+Creative Commons is not a law firm and provides no legal advice. See the
+full legal terms linked above for the authoritative terms of the license.
