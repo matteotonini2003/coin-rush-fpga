@@ -30,8 +30,8 @@ The project was developed for the *Digital Systems Design* course in the Master'
 
 | Language | Document |
 | --- | --- |
-| Italian | [Coin Rush — Technical Report (IT)](docs/Coin_Rush_Report_IT.pdf) |
-| English | [Coin Rush — Technical Report (EN)](docs/Coin_Rush_Report_EN.pdf) |
+| Italian | [Coin Rush — Technical Report (IT)](docs/Coin_Rush_report_IT.pdf) |
+| English | [Coin Rush — Technical Report (EN)](docs/Coin_Rush_report_EN.pdf) |
 
 The reports cover specifications, FPGA architecture, the game FSM, VGA timing, collision and collection logic, sprite ROMs, the audio subsystem, verification methodology, resource utilization, timing analysis, and experimental results.
 
